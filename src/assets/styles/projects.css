@@ -18,7 +18,7 @@
 /* 🎨 THEME FONT & COLOR OVERRIDES */
 [data-theme='rock'] .projects-wrapper {
   --theme-accent: rgba(255, 0, 0, 0.8);
-  --theme-font: 'Rock Salt', cursive;
+  --theme-font: 'Metal Mania', cursive;
 }
 
 [data-theme='jazz'] .projects-wrapper {
@@ -33,7 +33,7 @@
 
 [data-theme='rap'] .projects-wrapper {
   --theme-accent: rgba(42, 161, 18, 0.8);
-  --theme-font: 'Permanent Marker', cursive;
+  --theme-font: 'Rock Salt', cursive;
 }
 
 [data-theme='country'] .projects-wrapper {

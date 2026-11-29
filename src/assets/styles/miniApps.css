@@ -13,7 +13,7 @@
 
 .mini-apps-wrapper--rock {
   --theme-accent: rgba(255, 0, 0, 0.8);
-  --theme-font: 'Rock Salt', cursive;
+  --theme-font: 'Metal Mania', cursive;
 }
 .mini-apps-wrapper--jazz {
   --theme-accent: rgba(136, 117, 109, 0.8);
@@ -25,7 +25,7 @@
 }
 .mini-apps-wrapper--rap {
   --theme-accent: rgba(42, 161, 18, 0.8);
-  --theme-font: 'Permanent Marker', cursive;
+  --theme-font: 'Rock Salt', cursive;
 }
 .mini-apps-wrapper--country {
   --theme-accent: rgba(153, 115, 61, 0.8);

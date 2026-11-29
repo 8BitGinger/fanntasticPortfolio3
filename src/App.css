@@ -56,7 +56,7 @@
     text-align: center;
     padding: 50px;
     font-size: 0.8em;
-    font-family: 'NewsReader', serif;
+    font-family: 'Newsreader', serif;
 }
 
 .hide {
@@ -203,7 +203,7 @@
 }
 
 /* Theme border accents on the inner glass card */
-.card--rock, .resume-tile--rock {
+.card--rock {
   border-color: rgba(255, 0, 0, 0.9);
   box-shadow: 0 8px 32px rgba(255, 0, 0, 0.5);
 }

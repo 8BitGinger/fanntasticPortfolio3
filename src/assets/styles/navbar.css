@@ -34,12 +34,6 @@
   cursor: pointer;
 }
 
-.nav-logo-placeholder {
-  width: 32px;
-  height: 32px;
-  background-color: #ff4500; /* A pop of 8Bit orange */
-  border-radius: 4px; /* Slightly rounded, could be 50% for a circle */
-}
 
 .nav-title {
   font-size: 1.25rem;

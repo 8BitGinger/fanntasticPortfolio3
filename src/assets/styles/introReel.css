@@ -22,10 +22,10 @@
   box-shadow: 0 8px 32px color-mix(in srgb, var(--accent) 40%, transparent);
 }
 
-.reel--rock { --accent: #ff3b3b; --tf: 'Rock Salt', cursive; --tf-size: 6cqw; }
+.reel--rock { --accent: #ff3b3b; --tf: 'Metal Mania', cursive; --tf-size: 8cqw; }
 .reel--jazz { --accent: #c2ad9f; --tf: 'Limelight', cursive; --tf-size: 9cqw; }
 .reel--pop { --accent: #ff3fa4; --tf: 'Bungee Shade', cursive; --tf-size: 7cqw; }
-.reel--rap { --accent: #4fd12f; --tf: 'Permanent Marker', cursive; --tf-size: 8.5cqw; }
+.reel--rap { --accent: #4fd12f; --tf: 'Rock Salt', cursive; --tf-size: 6cqw; }
 .reel--country { --accent: #cf9f5f; --tf: 'Special Elite', serif; --tf-size: 8.5cqw; }
 .reel--lofi { --accent: #a99bff; --tf: 'Changa One', sans-serif; --tf-size: 9cqw; }
 
