@@ -191,7 +191,7 @@ export default function About({ theme }) {
       </div>
 
        <div className="bento">
-        <div className="bento-cell span-2">
+        <div className="bento-cell span-2 hide">
           <Cards.PhotoCardWide
             img={newsPic}
 

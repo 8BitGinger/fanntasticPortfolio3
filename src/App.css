@@ -59,6 +59,11 @@
     font-family: 'NewsReader', serif;
 }
 
+.hide {
+    display: none;
+}
+
+
 .child-card {
    
    width: fit-content;

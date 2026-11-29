@@ -36,6 +36,8 @@ import img28 from '../assets/pictures/project-pics/oracleDeck.webp';
 import img29 from '../assets/pictures/project-pics/rigCheck.webp';
 import img30 from '../assets/pictures/project-pics/ryfiStudioLogo.webp';
 import img31 from '../assets/pictures/project-pics/satTracker.webp';
+import img32 from '../assets/pictures/project-pics/slideForge.webp';
+
 
 const projectList = [
   {
@@ -317,9 +319,9 @@ const projectList = [
     link: '',
     git: 'https://github.com/8BitGinger/rigcheck',
     youtube: '',
-    category: 'tools',
+    category: 'obs',
     // Also listed under these filters.
-    extraCategories: ['obs'],
+    // extraCategories: ['tools'],
   },
 
   {
@@ -342,7 +344,18 @@ const projectList = [
     git: 'https://github.com/8BitGinger/starlinkSatTracker',
     youtube: '',
     category: 'web',
-  }
+  },
+
+  {
+    img: img32,
+    title: 'Slide Forge',
+    subtitle: 'Electron, JS, Python',
+    description: 'A presentation tool built with Electron, JavaScript, and Python.',
+    link: '',
+    git: 'https://github.com/8BitGinger/videoSlideshowMaker',
+    youtube: '',
+    category: 'tools',
+  },
 ];
 
 const getCategoryIcon = (category) => {
