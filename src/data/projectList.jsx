@@ -37,6 +37,7 @@ import img29 from '../assets/pictures/project-pics/rigCheck.webp';
 import img30 from '../assets/pictures/project-pics/ryfiStudioLogo.webp';
 import img31 from '../assets/pictures/project-pics/satTracker.webp';
 import img32 from '../assets/pictures/project-pics/slideForge.webp';
+import img33 from '../assets/pictures/project-pics/heliosFrontier.webp';
 
 
 const projectList = [
@@ -356,6 +357,17 @@ const projectList = [
     youtube: '',
     category: 'tools',
   },
+
+  {
+    img: img33,
+    title: 'Helios Frontier',
+    subtitle: 'A Sci-Fi Strategy Game',
+    description: 'A browser-based, turn-based 4X / resource-trading strategy game for 2–4 factions. Chart a procedurally generated star sector, trade resources, research technology and fight for control.',
+    link: 'https://stategygame.vercel.app/',
+    git: 'https://github.com/8BitGinger/strategyGame',
+    youtube: '',
+    category: 'game',
+  }
 ];
 
 const getCategoryIcon = (category) => {
