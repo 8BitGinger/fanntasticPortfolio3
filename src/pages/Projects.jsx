@@ -3,7 +3,7 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { ChevronLeft, ChevronRight, Clapperboard, CassetteTape } from 'lucide-react';
 import projectList from '../data/projectList';
 import '../assets/styles/projects.css';
-import { getCategoryIcon, categoryLabels } from '../data/projectList';
+import { getCategoryIcon, categoryLabels, categoryOrder } from '../data/projectList';
 import SEO from '../components/SEO';
 import ProjectModal from '../components/ProjectModal';
 import ContentGallery from '../components/ContentGallery';
@@ -38,7 +38,9 @@ export default function Projects() {
 
   const categories = useMemo(() => {
     const seen = new Set(projectList.map((p) => p.category));
-    return ['all', ...Array.from(seen)];
+    const ordered = categoryOrder.filter((c) => seen.has(c));
+    const unlisted = [...seen].filter((c) => !categoryOrder.includes(c));
+    return ['all', ...ordered, ...unlisted];
   }, []);
 
   const displayProjects = useMemo(() => {

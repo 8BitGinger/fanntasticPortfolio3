@@ -4,6 +4,7 @@ import {
   FaBrain,
   FaLayerGroup,
   FaTools,
+  FaMusic,
 } from 'react-icons/fa';
 
 import { SiObsstudio } from 'react-icons/si';
@@ -26,7 +27,7 @@ import img7 from '../assets/pictures/project-pics/obsShowTimerProject.webp';
 import img19 from '../assets/pictures/project-pics/ryfiProject.webp';
 import img20 from '../assets/pictures/project-pics/webPhotoLogo.webp';
 import img21 from '../assets/pictures/project-pics/silverKnight.webp';
-import img22 from '../assets/pictures/project-pics/desktopCleanerProject.webp';
+import img22 from '../assets/pictures/project-pics/desktopOrganizer.webp';
 import img23 from '../assets/pictures/project-pics/terraCotta.webp';
 import img24 from '../assets/pictures/project-pics/8bitgotchi.webp';
 import img25 from '../assets/pictures/project-pics/backdropStudio.png';
@@ -38,6 +39,7 @@ import img30 from '../assets/pictures/project-pics/ryfiStudioLogo.webp';
 import img31 from '../assets/pictures/project-pics/satTracker.webp';
 import img32 from '../assets/pictures/project-pics/slideForge.webp';
 import img33 from '../assets/pictures/project-pics/heliosFrontier.webp';
+import img34 from '../assets/pictures/project-pics/lofiMixStudio.webp';
 
 
 const projectList = [
@@ -63,6 +65,7 @@ const projectList = [
     git: 'https://github.com/8BitGinger/ryfiMusic',
     youtube: '',
     category: 'fullstack',
+    extraCategories: ['music'],
   },
   {
     img: img3,
@@ -133,7 +136,7 @@ const projectList = [
     link: '',
     git: 'https://github.com/8BitGinger/lyricMaker',
     youtube: '',
-    category: 'tools',
+    category: 'music',
   },
 
   {
@@ -234,10 +237,10 @@ const projectList = [
 
   {
     img: img22,
-    title: 'Desktop Cleaner',
-    subtitle: 'Python tkinter',
+    title: 'Desktop Organizer',
+    subtitle: 'Python',
     description:
-      'A desktop app for cleaning and organizing files on your computer, built with Python and tkinter.',
+      'A desktop app for cleaning, transferring and organizing files on your computer, built with Python.',
     link: '',
     git: 'https://github.com/8BitGinger/desktopCleaner',
     youtube: '',
@@ -298,7 +301,7 @@ const projectList = [
     link: 'https://8bitginger.github.io/neonStudio/',
     git: 'https://github.com/8BitGinger/neonStudio',
     youtube: '',
-    category: 'web',
+    category: 'music',
   },
 
   {
@@ -333,7 +336,7 @@ const projectList = [
     link: '',
     git: 'https://github.com/8BitGinger/ryfiStudio',
     youtube: '',
-    category: 'tools',
+    category: 'music',
   },
 
   {
@@ -367,6 +370,17 @@ const projectList = [
     git: 'https://github.com/8BitGinger/strategyGame',
     youtube: '',
     category: 'game',
+  },
+
+  {
+    img: img34,
+    title: 'Lofi Mix Studio',
+    subtitle: 'Python',
+    description: 'A Python tool for creating lofi multi song mixes for YouTube.',
+    link: '',
+    git: 'https://github.com/8BitGinger/lofiMusicVidMaker',
+    youtube: '',
+    category: 'music',
   }
 ];
 
@@ -386,6 +400,8 @@ const getCategoryIcon = (category) => {
       return <HiMiniCircleStack />;
     case 'fullstack':
       return <FaLayerGroup />;
+    case 'music':
+      return <FaMusic />;
     default:
       return <MdOutlineDisabledByDefault />;
   }
@@ -399,6 +415,7 @@ const iconList = {
   ai: <FaBrain />,
   backend: <HiMiniCircleStack />,
   fullstack: <FaLayerGroup />,
+  music: <FaMusic />,
   default: <MdOutlineDisabledByDefault />,
 };
 
@@ -410,6 +427,7 @@ const categoryColors = {
   ai: '#E91E63',
   backend: '#607D8B',
   fullstack: '#795548',
+  music: '#00BCD4',
   default: '#607D8B',
 };
 
@@ -421,8 +439,12 @@ const categoryLabels = {
   ai: 'AI',
   backend: 'Backend',
   fullstack: 'Full-Stack',
+  music: 'Music',
   default: 'Other',
 };
 
-export { getCategoryIcon, categoryColors, categoryLabels, iconList };
+// Display order for the category filter buttons on the Projects page
+const categoryOrder = ['obs', 'fullstack', 'ai', 'tools', 'game', 'music', 'web', 'backend'];
+
+export { getCategoryIcon, categoryColors, categoryLabels, categoryOrder, iconList };
 export default projectList;
