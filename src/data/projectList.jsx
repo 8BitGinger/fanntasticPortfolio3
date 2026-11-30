@@ -40,6 +40,7 @@ import img31 from '../assets/pictures/project-pics/satTracker.webp';
 import img32 from '../assets/pictures/project-pics/slideForge.webp';
 import img33 from '../assets/pictures/project-pics/heliosFrontier.webp';
 import img34 from '../assets/pictures/project-pics/lofiMixStudio.webp';
+import img35 from '../assets/pictures/project-pics/realmWeave.webp';
 
 
 const projectList = [
@@ -139,6 +140,17 @@ const projectList = [
     category: 'music',
   },
 
+    {
+    img: img35,
+    title: 'Realm Weave',
+    subtitle: 'JS, Canvas',
+    description: 'A browser-based world-building tool for creating and visualizing fantasy realms.',
+    link: 'https://8bitginger.github.io/realmWeave/',
+    git: 'https://github.com/8BitGinger/realmWeave',
+    youtube: '',
+    category: 'web',
+  },
+
   {
     img: img9,
     title: 'Weekly Moodal',
@@ -161,6 +173,18 @@ const projectList = [
     git: 'https://github.com/8BitGinger/workforceManager',
     youtube: '',
     category: 'backend',
+  },
+
+    {
+    img: img1,
+    title: 'Gumshoe RPG',
+    subtitle: 'React, Spline',
+    description:
+      'A noir detective-themed TTRPG companion site built with React and interactive 3D Spline scene to bring the world of Gumshoe to life.',
+    link: 'https://gumshoerpg.com/',
+    git: 'https://github.com/8BitGinger/GumshoeReact',
+    youtube: '',
+    category: 'game',
   },
 
   {
@@ -187,17 +211,7 @@ const projectList = [
     category: 'ai',
   },
 
-  {
-    img: img1,
-    title: 'Gumshoe RPG',
-    subtitle: 'React, Spline',
-    description:
-      'A noir detective-themed TTRPG companion site built with React and interactive 3D Spline scene to bring the world of Gumshoe to life.',
-    link: 'https://gumshoerpg.com/',
-    git: 'https://github.com/8BitGinger/GumshoeReact',
-    youtube: '',
-    category: 'game',
-  },
+
 
   {
     img: img18,
@@ -209,6 +223,17 @@ const projectList = [
     git: 'https://github.com/8BitGinger/golfSimulator',
     youtube: '',
     category: 'game',
+  },
+
+    {
+    img: img25,
+    title: 'Backdrop Studio',
+    subtitle: 'Canvas 2D, Remotion Player, Remotion CLI',
+    description: 'Seeded, procedural motion backgrounds (29 patterns + a Chaos layer-stacker) drawn with Canvas 2D, previewed with the Remotion Player and rendered to video with the Remotion CLI. Every frame is a pure function of (look, time), so the same JSON renders the same pixels at any resolution, in any order, on any number of cores.',
+    link: '',
+    git: 'https://github.com/8BitGinger/motionDesignEngine',
+    youtube: '',
+    category: 'tools',
   },
 
   {
@@ -235,17 +260,7 @@ const projectList = [
     category: 'game',
   },
 
-  {
-    img: img22,
-    title: 'Desktop Organizer',
-    subtitle: 'Python',
-    description:
-      'A desktop app for cleaning, transferring and organizing files on your computer, built with Python.',
-    link: '',
-    git: 'https://github.com/8BitGinger/desktopCleaner',
-    youtube: '',
-    category: 'tools',
-  },
+
 
   {
     img: img23,
@@ -271,16 +286,7 @@ const projectList = [
     category: 'web',
   },
 
-  {
-    img: img25,
-    title: 'Backdrop Studio',
-    subtitle: 'Canvas 2D, Remotion Player, Remotion CLI',
-    description: 'Seeded, procedural motion backgrounds (29 patterns + a Chaos layer-stacker) drawn with Canvas 2D, previewed with the Remotion Player and rendered to video with the Remotion CLI. Every frame is a pure function of (look, time), so the same JSON renders the same pixels at any resolution, in any order, on any number of cores.',
-    link: '',
-    git: 'https://github.com/8BitGinger/motionDesignEngine',
-    youtube: '',
-    category: 'tools',
-  },
+
   
   {
     img: img26,
@@ -361,6 +367,18 @@ const projectList = [
     category: 'tools',
   },
 
+    {
+    img: img22,
+    title: 'Desktop Organizer',
+    subtitle: 'Python',
+    description:
+      'A desktop app for cleaning, transferring and organizing files on your computer, built with Python.',
+    link: '',
+    git: 'https://github.com/8BitGinger/desktopCleaner',
+    youtube: '',
+    category: 'tools',
+  },
+
   {
     img: img33,
     title: 'Helios Frontier',
@@ -381,7 +399,9 @@ const projectList = [
     git: 'https://github.com/8BitGinger/lofiMusicVidMaker',
     youtube: '',
     category: 'music',
-  }
+  }, 
+
+
 ];
 
 const getCategoryIcon = (category) => {
